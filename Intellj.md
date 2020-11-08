@@ -3,7 +3,7 @@
 
 https://stackoverflow.com/questions/33349456/how-to-make-auto-reload-with-spring-boot-on-idea-intellij
 
-* Add maven dependencies
+1.  Add maven dependencies
 
 ``` xml
 <dependency>
@@ -12,13 +12,13 @@ https://stackoverflow.com/questions/33349456/how-to-make-auto-reload-with-spring
     <optional>true</optional>
 </dependency>
 ```
-* in intellj Setting, check Build project automatically 
+2.  in intellj Setting, check Build project automatically 
 
 Second, verify that the option check-box File->Setting –> Build, Execution, Deployment –> Compiler–>Build project automatically is selected.
 
 Last, press SHIFT+CTRL+A for Linux/Windows users or Command+SHIFT+A for Mac users, then type registry in the opened pop-up window. Scroll down to Registry... using the down arrow key and hit ENTER on Registry.... In the Registry window verify the option compiler.automake.allow.when.app.running is checked.
 
-* in intellj Settings, check compiler.automake.allow.when.app.running
+3.  in intellj Settings, check compiler.automake.allow.when.app.running
 
 
 shift + command + A

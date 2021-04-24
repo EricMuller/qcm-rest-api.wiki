@@ -30,4 +30,7 @@ docker system prune
 # useful command
 
 docker ps
+# 
+docker container ls
 
+docker  container start qcm-postgres

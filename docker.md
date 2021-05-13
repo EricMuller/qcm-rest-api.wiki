@@ -1,7 +1,7 @@
 
 # install postgres container
 
-docker run --name qcm-postgres-p 5433:5432 -e POSTGRES_PASSWORD=postgres -d postgres
+docker run --name qcm-postgres -p 5433:5432 -e POSTGRES_PASSWORD=postgres -d postgres:10.12
 
 # connection psql
 

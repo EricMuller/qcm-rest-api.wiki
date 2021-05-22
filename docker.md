@@ -34,3 +34,16 @@ docker ps
 docker container ls
 
 docker  container start qcm-postgres
+
+# build app image 
+
+mvn clean package -Dmaven.test.skip=true
+docker build -t ericmuller/qcm-rest-api ./qcm-app
+
+# run app image 
+
+docker run --name ericmuller/qcm-rest-api -p 8080:8081 -d qcm-rest-api
+
+rem docker exec -it qcm-rest-api bash
+
+rem docker history --format "{{.ID}} {{.CreatedBy}} {{.Size}}" qcm-rest-api

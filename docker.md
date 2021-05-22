@@ -42,7 +42,7 @@ docker build -t ericmuller/qcm-rest-api ./qcm-app
 
 # run app image 
 
-docker run --name ericmuller/qcm-rest-api -p 8080:8081 -d qcm-rest-api
+docker run --name qcm-rest-api -p 8080:8081 -d # ericmuller/qcm-rest-api
 
 rem docker exec -it qcm-rest-api bash
 

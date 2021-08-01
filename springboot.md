@@ -1,7 +1,7 @@
 
 # settings
 
-# desactivate hal style
+### desactivate hal style
 ```json
 spring:
   hateoas:

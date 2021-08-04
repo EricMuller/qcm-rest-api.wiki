@@ -47,3 +47,7 @@ docker run --name qcm-rest-api -p 8080:8081 -d # ericmuller/qcm-rest-api
 rem docker exec -it qcm-rest-api bash
 
 rem docker history --format "{{.ID}} {{.CreatedBy}} {{.Size}}" qcm-rest-api
+
+# clean
+
+docker volume prune

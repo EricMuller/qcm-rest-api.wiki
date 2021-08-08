@@ -1,7 +1,4 @@
 
-Standalone
-============
-
 [Download](https://www.keycloak.org/archive/downloads-10.0.2.html)
 
 Unzip 
@@ -13,7 +10,7 @@ sudo tar -xzvf keycloak-10.0.2.tar.gz
 sudo chown -R nexus:nexus keycloak-10.0.2
 ```
 
-Postgres config
+Update Standalone config
 ---------------
 
 ``` sh
@@ -47,14 +44,14 @@ sudo vi /opt/keycloak-10.0.2/standalone/configuration/standalone.xml
 3.  Jpa Connection
 
 ``` xml
-         <spi name="connectionsJpa">
-                <provider name="default" enabled="true">
-                    <properties>
-                        <property name="dataSource" value="java:jboss/datasources/KeycloakDS"/>
-                        <property name="initializeEmpty" value="true"/>
-                        <property name="migrationStrategy" value="update"/>
-                        <property name="migrationExport" value="${jboss.home.dir}/keycloak-database-update.sql"/>
-                    </properties>
-                </provider>
-            </spi>
+<spi name="connectionsJpa">
+       <provider name="default" enabled="true">
+           <properties>
+              <property name="dataSource" value="java:jboss/datasources/KeycloakDS"/>
+              <property name="initializeEmpty" value="true"/>
+              <property name="migrationStrategy" value="update"/>
+              <property name="migrationExport" value="${jboss.home.dir}/keycloak-database-update.sql"/>
+            </properties>
+        </provider>
+</spi>
 ``` 

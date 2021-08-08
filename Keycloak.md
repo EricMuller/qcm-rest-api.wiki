@@ -92,7 +92,7 @@ Create new file module.xml
 
 Add postgresql-9.2-1004.jdbc41.jar
 
-[ download here] (https://jdbc.postgresql.org/download.html)
+[download] (https://jdbc.postgresql.org/download.html)
 
 
 

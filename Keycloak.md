@@ -4,8 +4,9 @@
 Postgres
 ----------------
 
-todo
+create user keycloak
 
+create database keycloak
 
 
 Unzip 

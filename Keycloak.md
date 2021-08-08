@@ -69,3 +69,30 @@ sudo vi /opt/keycloak-10.0.2/standalone/configuration/standalone.xml
         </provider>
 </spi>
 ``` 
+4. Jdbc
+
+Create folder /opt/keycloak-3.3.0.Final/modules/system/layers/keycloak/org/postgresql/main
+
+Create new file module.xml
+
+``` xml
+<?xml version="1.0" ?>
+<module xmlns="urn:jboss:module:1.3" name="org.postgresql">
+ 
+    <resources>
+        <resource-root path="postgresql-9.2-1004.jdbc41.jar" />
+    </resources>
+ 
+    <dependencies>
+        <module name="javax.api"/>
+        <module name="javax.transaction.api"/>
+    </dependencies>
+</module>
+```
+
+Add postgresql-9.2-1004.jdbc41.jar
+
+[ download here] (https://jdbc.postgresql.org/download.html)
+
+
+

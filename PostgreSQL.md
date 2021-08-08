@@ -1,9 +1,9 @@
-.1 Dupliquer une base de données sur le même moteur sous un nom différent
+1. Dupliquer une base de données sur le même moteur sous un nom différent
 ``` sql
 select CURRENT_USER;
 ```
 
-.2 Dupliquer une base de données sur le même moteur sous un nom différent
+2. Dupliquer une base de données sur le même moteur sous un nom différent
  
 Copie à l'identique, utilisez la commande sql :
 ``` sql

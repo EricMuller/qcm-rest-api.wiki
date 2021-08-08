@@ -95,4 +95,12 @@ Add postgresql-9.2-1004.jdbc41.jar
 [download](https://jdbc.postgresql.org/download.html)
 
 
+5. reverse proxy
 
+in stanalone.xml add attribute proxy-address-forwarding="true"
+
+``` xml
+<server name="default-server">
+                <http-listener name="default" socket-binding="http" redirect-socket="proxy-https" enable-http2="true" proxy-address-forwarding="true" />
+
+```

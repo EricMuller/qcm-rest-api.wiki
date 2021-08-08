@@ -21,7 +21,7 @@ sudo vi /opt/keycloak-10.0.2/standalone/configuration/standalone.xml
 
 ``` xml
 <datasources>
-<datasource jndi-name="java:jboss/datasources/KeycloakDS" pool-name="KeycloakDS" enabled="true" use-java-context="true">
+  <datasource jndi-name="java:jboss/datasources/KeycloakDS" pool-name="KeycloakDS" enabled="true" use-java-context="true">
     <connection-url>jdbc:postgresql://localhost:5432/keycloak</connection-url>
     <driver>postgresql</driver>
     <pool>
@@ -31,8 +31,8 @@ sudo vi /opt/keycloak-10.0.2/standalone/configuration/standalone.xml
         <user-name>keycloak</user-name>
         <password>keycloak</password>
     </security>
-</datasource>
-...
+  </datasource>
+  ...
 <datasources>
 ``` 
 
@@ -40,10 +40,10 @@ sudo vi /opt/keycloak-10.0.2/standalone/configuration/standalone.xml
 
 ``` xml
 <drivers>
-<driver name="postgresql" module="org.postgresql">
+  <driver name="postgresql" module="org.postgresql">
      <xa-datasource-class>org.postgresql.xa.PGXADataSource</xa-datasource-class>
-</driver>
-...
+  </driver>
+  ...
 <drivers>
 ``` 
 

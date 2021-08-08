@@ -8,7 +8,7 @@ select CURRENT_USER;
 Copie à l'identique, utilisez la commande sql :
 
 ``` sql
-create database <nom_nouvelle_base> with template <base_convoitée> ;
+create database name_new_base with template name_current_base ;
 ```
 Copie en changeant le tablespace et le propriétaire:
 ``` sql

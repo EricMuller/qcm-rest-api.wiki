@@ -2,7 +2,9 @@
 Standalone
 ============
 
-1. unzip 
+Unzip 
+-----
+
 https://www.keycloak.org/archive/downloads-10.0.2.html
 
 ``` sh
@@ -11,7 +13,8 @@ sudo tar -xzvf keycloak-10.0.2.tar.gz
 sudo chown -R nexus:nexus keycloak-10.0.2
 ```
 
-2. postgres config
+Postgres config
+---------------
 
 ``` sh
 sudo vi /opt/keycloak-10.0.2/standalone/configuration/standalone.xml

@@ -20,7 +20,7 @@ Postgres config
 sudo vi /opt/keycloak-10.0.2/standalone/configuration/standalone.xml
 ``` 
 
-    1. section <dataSources>
+    1.  section <dataSources>
 
 ``` xml
 <datasource jndi-name="java:jboss/datasources/KeycloakDS" pool-name="KeycloakDS" enabled="true" use-java-context="true">
@@ -36,7 +36,7 @@ sudo vi /opt/keycloak-10.0.2/standalone/configuration/standalone.xml
 </datasource>
 ``` 
 
-    2. section <drivers>
+    2.  section <drivers>
 
 ``` xml
 <driver name="postgresql" module="org.postgresql">
@@ -44,7 +44,7 @@ sudo vi /opt/keycloak-10.0.2/standalone/configuration/standalone.xml
 </driver>
 ``` 
 
-    3. Jpa Connection
+    3.  Jpa Connection
 
 ``` xml
          <spi name="connectionsJpa">

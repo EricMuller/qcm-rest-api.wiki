@@ -4,8 +4,8 @@ Standalone
 
 Unzip 
 -----
+[Download](https://www.keycloak.org/archive/downloads-10.0.2.html)
 
-https://www.keycloak.org/archive/downloads-10.0.2.html
 
 ``` sh
 cd /opt

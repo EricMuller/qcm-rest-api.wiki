@@ -1,3 +1,7 @@
+``` sql
+select CURRENT_USER;
+```
+
 .1 Dupliquer une base de données sur le même moteur sous un nom différent
  
 Copie à l'identique, utilisez la commande sql :

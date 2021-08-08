@@ -13,6 +13,8 @@ Copie en changeant le tablespace et le propriétaire:
 ``` sql
 create database <nom_nouvelle_base> with template <base_convoitée> tablespace <nouveau_tablespace> owner <nouveau_propriétaire>;
 ```
-3. change owner
 
+3. change owner
+``` sql
 ALTER DATABASE name OWNER TO new_owner;
+```

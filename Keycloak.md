@@ -41,7 +41,7 @@ sudo vi /opt/keycloak-10.0.2/standalone/configuration/standalone.xml
 </driver>
 ``` 
 
-3.  Jpa Connection
+3.  Datasource Jpa 
 
 ``` xml
 <spi name="connectionsJpa">

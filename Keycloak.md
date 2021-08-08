@@ -20,6 +20,7 @@ sudo vi /opt/keycloak-10.0.2/standalone/configuration/standalone.xml
 1.  Section dataSources
 
 ``` xml
+<datasources>
 <datasource jndi-name="java:jboss/datasources/KeycloakDS" pool-name="KeycloakDS" enabled="true" use-java-context="true">
     <connection-url>jdbc:postgresql://localhost:5432/keycloak</connection-url>
     <driver>postgresql</driver>
@@ -31,14 +32,19 @@ sudo vi /opt/keycloak-10.0.2/standalone/configuration/standalone.xml
         <password>keycloak</password>
     </security>
 </datasource>
+...
+<datasources>
 ``` 
 
 2.  Section drivers
 
 ``` xml
+<drivers>
 <driver name="postgresql" module="org.postgresql">
      <xa-datasource-class>org.postgresql.xa.PGXADataSource</xa-datasource-class>
 </driver>
+...
+<drivers>
 ``` 
 
 3.  Datasource Jpa 

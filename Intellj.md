@@ -18,7 +18,7 @@ Second, verify that the option check-box File->Setting –> Build, Execution, De
 
 Last, press SHIFT+CTRL+A for Linux/Windows users or Command+SHIFT+A for Mac users, then type registry in the opened pop-up window. Scroll down to Registry... using the down arrow key and hit ENTER on Registry.... In the Registry window verify the option compiler.automake.allow.when.app.running is checked.
 
-3.  in intellj Settings, check compiler.automake.allow.when.app.running
+3.  in intellj 2020 Settings, check compiler.automake.allow.when.app.running
 
 
 shift + command + A

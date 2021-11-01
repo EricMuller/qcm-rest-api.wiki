@@ -156,3 +156,6 @@ service.bat /uninstall /name keycloak
 P.S. Run across "WFLYSRV0239: Aborting with exit code 1" https://access.redhat.com/solutions/3712111
 
 Solution: make sure JBOSS_HOME is accessible and read-write for the windows user running the service.
+
+### workaround with script import deprecated in new keycloakversion
+>standalone.bat -Dkeycloak.profile.feature.upload_scripts=enabled

@@ -119,3 +119,40 @@ fix the default frontendUrl whith https uri in order to fix console browser issu
             </spi>
 
 ```
+
+keycloak as w10 service
+---------------
+
+https://stackoverflow.com/questions/57051516/how-can-i-install-keycloak-as-a-service-so-it-starts-automatically
+
+
+To install Keycloak 10 as a Windows service, I followed these steps (change paths as needed!):
+
+Add these lines in C:\tools\keycloak-10.0.2\bin\standalone.bat
+
+set JAVA_HOME=C:\tools\openjdk-15_windows-x64\jdk-15
+set JBOSS_HOME=C:\tools\keycloak-10.0.2
+
+(I don't like this so much, but I don't want this setting at system or account level)
+
+Open a cmd as Administrator ([WINDOWS]+R, cmd, [CTRL][SHIFT][ENTER])
+
+cd C:\tools\keycloak-10.0.2
+
+md bin\service
+
+xcopy /s docs\contrib\scripts\service\ bin\service
+
+cd bin\service
+
+service.bat install /name keycloak /display Keycloak /startup
+
+net start keycloak
+
+To uninstall, you can do
+
+service.bat /uninstall /name keycloak
+
+P.S. Run across "WFLYSRV0239: Aborting with exit code 1" https://access.redhat.com/solutions/3712111
+
+Solution: make sure JBOSS_HOME is accessible and read-write for the windows user running the service.

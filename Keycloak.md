@@ -97,10 +97,25 @@ Add postgresql-9.2-1004.jdbc41.jar
 
 5. reverse proxy
 
-in stanalone.xml add attribute proxy-address-forwarding="true"
+in standalone.xml add attribute proxy-address-forwarding="true"
 
 ``` xml
 <server name="default-server">
                 <http-listener name="default" socket-binding="http" redirect-socket="proxy-https" enable-http2="true" proxy-address-forwarding="true" />
+
+```
+
+fix the frontendUrl whith https uri in order to fix console browser issue ( was loaded over https , but requested an insecured script)
+
+``` xml
+ <spi name="hostname">
+                <default-provider>default</default-provider>
+                <provider name="default" enabled="true">
+                    <properties>
+                        <property name="frontendUrl" value="${keycloak.frontendUrl:https://keycloak.webmarks.net/auth}"/>
+                        <property name="forceBackendUrlToFrontendUrl" value="false"/>
+                    </properties>
+                </provider>
+            </spi>
 
 ```

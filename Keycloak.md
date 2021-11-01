@@ -105,7 +105,7 @@ in standalone.xml add attribute proxy-address-forwarding="true"
 
 ```
 
-fix the frontendUrl whith https uri in order to fix console browser issue ( was loaded over https , but requested an insecured script)
+fix the default frontendUrl whith https uri in order to fix console browser issue ( was loaded over https , but requested an insecured script)
 
 ``` xml
  <spi name="hostname">

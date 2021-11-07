@@ -120,6 +120,60 @@ fix the default frontendUrl whith https uri in order to fix console browser issu
 
 ```
 
+http with apache 2.4  (w10)
+---------------
+- httpd.conf
+
+LoadModule headers_module modules/mod_headers.so
+
+- httpd-vhost.conf
+```
+<VirtualHost *:443>
+	
+	ServerName keycloak.webmarks.net
+	
+	DocumentRoot "C:\apps\www\keycloak\static"
+
+	<Directory "C:\apps\www\keycloak\static" >
+           Options FollowSymLinks Indexes
+           AllowOverride all
+           Require all granted
+    </Directory>
+	
+    Alias /.well-known "${SRVROOT}/htdocs/.well-known"
+		
+    <Directory "${SRVROOT}/htdocs/.well-known">
+      Options FollowSymLinks Indexes
+      AllowOverride all
+      Require all granted
+    </Directory>
+
+
+    ProxyRequests Off
+    ProxyPreserveHost On
+    RequestHeader set X-Forwarded-Proto "https"
+    RequestHeader set X-Forwarded-Port "443"
+	
+
+    ProxyPass / http://keycloak.webmarks.net:8080/
+    ProxyPassReverse / http://keycloak.webmarks.net:8080/
+	
+	
+	ErrorLog C:\var\log\httpd\keycloak\error.log
+    CustomLog C:\var\log\httpd\keycloak\access.log common
+	
+	SSLEngine on
+    SSLCertificateFile "${CERTROOT}/webmarks.net-chain.pem"
+    SSLCertificateKeyFile "${CERTROOT}/webmarks.net-key.pem"
+	
+	
+    #RewriteCond %{HTTP_HOST} !^webmarks.net$ [NC]
+    #RewriteRule ^/?(.*)$ https://webmarks.net/$1 [NE,L,R=301]
+	
+</VirtualHost>
+```
+
+
 keycloak as w10 service
 ---------------
 

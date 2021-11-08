@@ -35,8 +35,10 @@ docker ps
 docker container ls -a
 
 # start one container
-
 docker  container start qcm-postgres
+
+# update one container
+docker container update qcm-postgres --restart unless-stopped
 
 # build app image 
 

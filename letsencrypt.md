@@ -6,6 +6,8 @@
 
 >>wacs.exe --source manual --host webmarks.net,nexus.webmarks.net,keycloak.webmarks.net,qcm.webmarks.net --validation filesystem --webroot "C:\apps\Apache24\htdocs" --store pemfiles --pemfilespath C:\apps\apache-certs
 
+>> --force  
+
 Dont crypt PEM for windows
 
 Need a accessible .well-know directory in the root 

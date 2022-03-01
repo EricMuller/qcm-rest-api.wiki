@@ -15,7 +15,7 @@ Unzip
 ``` sh
 cd /opt
 sudo tar -xzvf keycloak-10.0.2.tar.gz
-sudo chown -R nexus:nexus keycloak-10.0.2
+sudo chown -R keycloak:keycloak keycloak-10.0.2
 ```
 
 Update Standalone config

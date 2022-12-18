@@ -52,9 +52,10 @@ rem docker exec -it qcm-rest-app bash
 
 rem docker history --format "{{.ID}} {{.CreatedBy}} {{.Size}}" qcm-rest-api
 
-# clean one image
+# clean one unused image
 
 docker rmi $(docker images ericmuller/qcm-rest-app -q)
+
 docker rmi -f $(docker images ericmuller/qcm-rest-app -q)  # forceful deletion
 
 # clean unused image

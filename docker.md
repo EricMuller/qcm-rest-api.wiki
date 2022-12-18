@@ -3,7 +3,7 @@
 
 docker run --name qcm-postgres -p 5433:5432 -e POSTGRES_PASSWORD=postgres -d postgres:10.12 --restart unless-stopped
 
-# connection psql
+# test postgres container connection psql
 
 docker exec -it qcm-postgres bash
 
@@ -26,7 +26,6 @@ docker rm qcm-postgres
 
 docker system prune
 
-
 # useful command
 
 docker ps
@@ -40,19 +39,24 @@ docker  container start qcm-postgres
 # update one container
 docker container update qcm-postgres --restart unless-stopped
 
-# build app image 
+# build project app image 
 
 mvn clean package -Dmaven.test.skip=true
-docker build -t ericmuller/qcm-rest-api ./qcm-app
+docker build -t ericmuller//qcm-rest-app ./qcm-app
 
 # run app image 
 
-docker run --name qcm-rest-api -p 8080:8081 -d # ericmuller/qcm-rest-api
+docker run --name /qcm-rest-app -p 8080:8081 -d # ericmuller//qcm-rest-app
 
-rem docker exec -it qcm-rest-api bash
+rem docker exec -it qcm-rest-app bash
 
 rem docker history --format "{{.ID}} {{.CreatedBy}} {{.Size}}" qcm-rest-api
 
-# clean
+# clean one image
+
+docker rmi $(docker images ericmuller/qcm-rest-app -q)
+docker rmi -f $(docker images ericmuller/qcm-rest-app -q)  # forceful deletion
+
+# clean unused image
 
 docker volume prune

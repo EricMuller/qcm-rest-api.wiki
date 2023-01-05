@@ -33,4 +33,7 @@ We don’t have to set anything else in the frontend client.
 https://www.keycloak.org/docs/latest/securing_apps/#_spring_boot_adapter
 
 ## apache conf
+
+https://serverfault.com/questions/975432/protecting-apache-uri-with-keycloak-auth
+
 https://www.janua.fr/using-apache2-mod_auth_openidc-module-with-keycloak-openid-connect/

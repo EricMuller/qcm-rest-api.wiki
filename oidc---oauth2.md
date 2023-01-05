@@ -27,3 +27,6 @@ We therefore choose the “Access Type” public.
 Here we now also see why the suffix frontend makes sense at this point.
 
 We don’t have to set anything else in the frontend client.
+
+## doc keycloak
+https://www.keycloak.org/docs/latest/securing_apps/#_spring_boot_adapter

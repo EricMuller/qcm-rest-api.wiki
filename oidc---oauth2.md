@@ -29,4 +29,8 @@ Here we now also see why the suffix frontend makes sense at this point.
 We don’t have to set anything else in the frontend client.
 
 ## doc keycloak
+
 https://www.keycloak.org/docs/latest/securing_apps/#_spring_boot_adapter
+
+## apache conf
+https://www.janua.fr/using-apache2-mod_auth_openidc-module-with-keycloak-openid-connect/

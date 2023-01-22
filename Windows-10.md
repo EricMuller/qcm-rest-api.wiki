@@ -16,6 +16,8 @@ You should receive a message that says “NOTE: Changes to this setting require 
 
 If you wish to enable it again, you can use the command 
 
+
+
 > fsutil behavior set disablecompression 0
 
 # How to reduce size of docker data volume in Docker Desktop for Windows v2
@@ -28,3 +30,5 @@ The docker-desktop-data vhdx is normally in this location:
 
 > %LOCALAPPDATA%\Docker\wsl\data\ext4.vhdx
 
+# How to install nvm
+https://code-garage.fr/blog/comment-passer-facilement-dune-version-de-nodejs-a-une-autre/
